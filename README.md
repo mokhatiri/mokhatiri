@@ -10,13 +10,13 @@ A computer science enthusiast specializing in **Artificial Intelligence** and **
 
 `Repositories:` **15** • `Stars:` **0** • `Lines of code:` **141,871** • `Followers:` **16** • `Following:` **15**
 
-`Contribution target:` **500** • `Progress:` **26.8%**
+`Contribution target:` **500** • `Progress:` **26.6%**
 
 ## 🔥 Contribution Streak
 
 ![Streak Momentum](generated/streak-circle.svg)
 
-`Total contributions:` **134** • `Current streak:` **1 days** • `Longest streak:` **5 days** • `Momentum:` **20.0%**
+`Total contributions:` **133** • `Current streak:` **0 days** • `Longest streak:` **5 days** • `Momentum:` **0.0%**
 
 ## 💻 Top Languages
 
@@ -62,5 +62,5 @@ Check out my [repositories](https://github.com/mokhatiri?tab=repositories) for m
 [![Email](https://img.shields.io/badge/Email-mohamed.khatiri2006%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:mohamed.khatiri2006@gmail.com)
 
 <p align="center">
-  <i>Last updated: Sun, 06 Dec 2026 20:06:37 GMT</i>
+  <i>Last updated: Mon, 07 Dec 2026 07:11:52 GMT</i>
 </p>
