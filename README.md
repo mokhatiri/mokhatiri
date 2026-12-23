@@ -1,7 +1,7 @@
 <a href="https://mohammedkhatiri.vercel.app">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio.jpg">
-    <img src="assets/portfolio.webp" width="100%" alt="Mohammed Khatiri. A sunset over islands that turns into a map of my projects, then into an ink drawing. Opens my portfolio.">
+    <img src="assets/portfolio.webp" width="100%" alt="Mohammed Khatiri. A flight between islands into the evening, where stars write my name, then down to a map of my projects. Opens my portfolio.">
   </picture>
 </a>
 
