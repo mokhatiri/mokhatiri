@@ -1,66 +1,29 @@
-# Hi there, I'm Mohammed Khatiri 👋
+<a href="https://mohammedkhatiri.vercel.app">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/portfolio.jpg">
+    <img src="assets/portfolio.webp" width="100%" alt="Mohammed Khatiri. A sunset over islands that turns into a map of my projects, then into an ink drawing. Opens my portfolio.">
+  </picture>
+</a>
 
-A computer science enthusiast specializing in **Artificial Intelligence** and **Big Data**, passionate about exploring and analyzing large-scale data.
+**I'm looking for an internship from June to September 2027**, in AI or systems, in Morocco or abroad.
 
----
+**[Portfolio](https://mohammedkhatiri.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/khatirimohammed)** &nbsp;·&nbsp; **[Email](mailto:mohamed.khatiri2006@gmail.com)**
 
-## 📊 GitHub Stats
+## Things I built, and what came out
 
-![Contribution Progress](generated/stats-circle.svg)
+| Project | Result |
+| :-- | :-- |
+| **[Raft key-value store](https://github.com/mokhatiri/KVStore-raft-consensus)** · Go<br>Keeps several servers in agreement, and carries on when one crashes. | **0.2 s** to elect a new leader, no confirmed write lost in 10 crashes |
+| **[ProjMnemosyne](https://github.com/mokhatiri/ProjMnemosyne)** · Python<br>Reads AI papers and links their claims in a graph that agents search. | **0.94** recall at 5, finding the paper behind a claim among 111 |
+| **[Compliance as code](https://github.com/mokhatiri/CasC-pipeline)** · Ansible, Terraform<br>Hardens Linux servers and checks them against security standards. | **22% to 76%** of CIS Level 1 checks passed on a fresh Ubuntu server |
+| **[GlassBox AutoML](https://github.com/Gyro0/GlassBox-AutoML-Agent)** · NumPy<br>Machine learning written from scratch, so every step can be read. | **Within 1%** of scikit-learn across nine models |
+| **[Cost-aware decision trees](https://github.com/mokhatiri/regularized-decision-tree-optimality)** · Team research<br>Finds the best small tree when every question has a price. | **3× cheaper** at the median than an earlier method, on six datasets |
+| **[Nous](https://mohammedkhatiri.vercel.app/#nous)** · C<br>A small language that works out an AI program's worst bill before it runs. | **0 of 22** generated programs went over the promised cost |
 
-`Repositories:` **15** • `Stars:` **0** • `Lines of code:` **141,871** • `Followers:` **16** • `Following:` **15**
+[The map](https://mohammedkhatiri.vercel.app) has all 19 projects, with how they work and where some of them fell short.
 
-`Contribution target:` **500** • `Progress:` **25.6%**
+## Where it started
 
-## 🔥 Contribution Streak
+Scratch, in primary school. Then Java and C++ in 2020, machine learning and Hack The Box in 2021, and Python, C, Go and Rust since.
 
-![Streak Momentum](generated/streak-circle.svg)
-
-`Total contributions:` **128** • `Current streak:` **0 days** • `Longest streak:` **5 days** • `Momentum:` **0.0%**
-
-## 💻 Top Languages
-
-```
-Python          █████░░░░░░░░░░░░░░░ 23.1%
-Vue             █████░░░░░░░░░░░░░░░ 23.1%
-JavaScript      ███░░░░░░░░░░░░░░░░░ 15.4%
-C++             ██░░░░░░░░░░░░░░░░░░ 7.7%
-Java            ██░░░░░░░░░░░░░░░░░░ 7.7%
-Jupyter Notebook ██░░░░░░░░░░░░░░░░░░ 7.7%
-Rust            ██░░░░░░░░░░░░░░░░░░ 7.7%
-Go              ██░░░░░░░░░░░░░░░░░░ 7.7%
-```
-
----
-
-## 🛠️ Tech Stack
-
-**Languages:** Python, Java, JavaScript, TypeScript, Go, C++, C
-
-**ML/Data:** Pandas, NumPy, PyTorch, Machine Learning, Data Preprocessing
-
-**Web:** Django, Vue.js, Nuxt.js, REST APIs
-
-**DevOps:** Docker, Kubernetes, GitHub Actions, Git, SonarQube
-
-**Databases:** SQL, SQLite, Database Design, Data Modeling
-
----
-
-## 📌 Featured Projects
-
-[![Portfolio](https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-portfolio--backend--mu--mauve.vercel.app-blue)](https://portfolio-backend-mu-mauve.vercel.app/)
-
-Check out my [repositories](https://github.com/mokhatiri?tab=repositories) for more projects!
-
----
-
-### Contact me 
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-mokhatiri.github.io-blue?style=flat-square&logo=github)](https://portfolio-backend-mu-mauve.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-khatirimohammed-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/khatirimohammed)
-[![Email](https://img.shields.io/badge/Email-mohamed.khatiri2006%40gmail.com-D14836?style=flat-square&logo=gmail)](mailto:mohamed.khatiri2006@gmail.com)
-
-<p align="center">
-  <i>Last updated: Tue, 22 Dec 2026 22:51:04 GMT</i>
-</p>
+I get things once I've built them, so most of these repositories are me trying to understand something.
